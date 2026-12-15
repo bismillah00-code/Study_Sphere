@@ -2,22 +2,381 @@
 <html>
 
 <head>
-    <title>Study Planner</title>
+    <title>Launchpad | StudySphere</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
+    <!-- ================= NAVBAR ================= -->
+
     <nav>
-    <a href="index.html">Home</a>
-    <a href="launchpad.html">Launchpad</a>
-    <a href="knowledgevault.html">Knowledge Vault</a>
-    <a href="innovationhub.html">Innovation Hub</a>
-</nav>
 
-    <h1>📅 Study Planner</h1>
+        <a href="index.html">Home</a>
 
-    <p>Plan your daily study tasks.</p>
+        <a href="launchpad.html">Launchpad</a>
+
+        <a href="knowledgevault.html">Knowledge Vault</a>
+
+        <a href="innovationhub.html">Innovation Hub</a>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <header class="launch-hero">
+
+        <p class="launch-tag">
+            🚀 StudySphere Launchpad
+        </p>
+
+        <h1>Ready for Today's Mission?</h1>
+
+        <p class="launch-subtitle">
+            Focus on what matters.<br>
+            Not everything.
+        </p>
+
+    </header>
+
+    <!-- ================= MISSION BRIEFING ================= -->
+
+    <section class="mission-briefing">
+
+        <div class="briefing-card">
+
+            <h2>🚀 Mission Briefing</h2>
+
+            <p class="brief-text">
+                Every successful day begins with one clear mission.
+            </p>
+
+            <label>🎯 Today's Purpose</label>
+
+            <input
+                type="text"
+                placeholder="Example: Complete Physics Current Electricity Notes">
+
+            <label>🟢 Mission Status</label>
+
+            <div class="status ready">
+                Ready for Launch
+            </div>
+
+            <label>⏱ Planned Focus Time</label>
+
+            <div class="focus-box">
+                3 Hours Planned
+            </div>
+
+            <button class="launch-btn">
+                🚀 Begin Mission
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MAIN DASHBOARD ================= -->
+
+    <main class="dashboard">
+
+        <!-- Mission Board -->
+
+        <section class="card mission-board">
+
+            <h2>⭐ Mission Board</h2>
+
+            <p class="board-text">
+                Your top three missions for today.
+                Complete them before adding new ones.
+            </p>
+<p class="active-mission-label">
+    🚀 Active Mission
+</p>
+
+<p class="active-mission-text">
+    No mission launched yet.
+</p>
+            <div class="mission-list">
+
+                <div class="mission-card">
+
+    <h3>🔴 Mission Alpha</h3>
+
+    <input
+        type="text"
+        class="mission-input"
+        value="Complete Physics Numericals"
+    >
+
+    <span>⏱ 45 Minutes</span>
+
+</div>
+
+
+<div class="mission-card">
+
+    <h3>🟡 Mission Bravo</h3>
+
+    <input
+        type="text"
+        class="mission-input"
+        value="Revise Biology NCERT"
+    >
+
+    <span>⏱ 30 Minutes</span>
+
+</div>
+
+
+<div class="mission-card">
+
+    <h3>🔵 Mission Star</h3>
+
+    <input
+        type="text"
+        class="mission-input"
+        value="Python Practice"
+    >
+
+    <span>⏱ 40 Minutes</span>
+
+</div>
+            </div>
+
+            <div class="progress-section">
+
+    <h3>📊 Today's Mission Progress</h3>
+
+    <div class="progress-bar">
+
+        <div class="progress-fill board-progress-fill"></div>
+
+    </div>
+
+    <p class="progress-text board-progress-text">
+        0% Completed
+    </p>
+
+</div>
+
+        </section>
+
+        <!-- Mission Control -->
+
+        <section class="mission-control">
+
+            <h2>📡 Mission Control</h2>
+
+            <p class="control-text">
+
+                Monitor today's mission at a glance.
+
+            </p>
+
+            <div class="control-grid">
+
+                <div class="control-card target-card">
+
+                    <h3>🎯 Next Target</h3>
+
+                    <p>Physics Unit Test</p>
+
+                    <span>T-3 Days</span>
+
+                </div>
+
+                <div class="control-card streak-card">
+
+                    <h3>🔥 Current Streak</h3>
+
+                    <p>12 Days</p>
+
+                    <span>Keep Going!</span>
+
+                </div>
+
+                <div class="control-card focus-card">
+
+                    <h3>⚡ Focus Time</h3>
+
+                    <p>3 Hours Planned</p>
+
+                    <span>1 Hour Completed</span>
+
+                </div>
+
+                <div class="control-card revision-card">
+
+                    <h3>📚 Today's Revision</h3>
+
+                    <p>Current Electricity</p>
+
+                    <span>Chapter 3</span>
+
+                </div>
+
+            </div>
+
+        </section>
+<section class="mission-timeline">
+
+    <h2>🛰 Mission Timeline</h2>
+
+    <p class="timeline-text">
+
+        Your journey through today's mission.
+
+    </p>
+
+    <div class="timeline">
+
+        <div class="timeline-step completed">
+
+            <div class="dot"></div>
+
+            <div class="content">
+
+                <h3>🌅 Morning Briefing</h3>
+
+                <p>Mission Started</p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-step current">
+
+            <div class="dot"></div>
+
+            <div class="content">
+
+                <h3>📖 Physics</h3>
+
+                <p>Current Electricity</p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-step">
+
+            <div class="dot"></div>
+
+            <div class="content">
+
+                <h3>🧪 Chemistry</h3>
+
+                <p>Chemical Kinetics</p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-step">
+
+            <div class="dot"></div>
+
+            <div class="content">
+
+                <h3>🧬 Biology</h3>
+
+                <p>Evolution Revision</p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-step">
+
+            <div class="dot"></div>
+
+            <div class="content">
+
+                <h3>🌙 Mission Complete</h3>
+
+                <p>Debrief & Reflection</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- Daily Check-In -->
+
+        <section class="card daily-checkin">
+
+            <h2>✅ Daily Check-In</h2>
+
+            <p class="checkin-text">
+
+                Success isn't built in one day.
+                It's built every day.
+
+            </p>
+
+            <div class="check-item">
+
+                <input type="checkbox">
+
+                <label>I completed my Priority One Mission.</label>
+
+            </div>
+
+            <div class="check-item">
+
+                <input type="checkbox">
+
+                <label>I revised today's notes.</label>
+
+            </div>
+
+            <div class="check-item">
+
+                <input type="checkbox">
+
+                <label>I practiced questions.</label>
+
+            </div>
+
+            <div class="check-item">
+
+                <input type="checkbox">
+
+                <label>I learned something new today.</label>
+
+            </div>
+
+            <div class="check-item">
+
+                <input type="checkbox">
+
+                <label>I took care of my health.</label>
+
+            </div>
+
+            <button class="checkin-btn">
+
+                End Today's Mission
+
+            </button>
+           <div class="mission-complete-message">
+
+    <h3>🎉 Mission Complete!</h3>
+
+    <p>
+        Today's mission has been successfully completed.
+    </p>
+
+</div>
+
+        </section>
+
+    </main>
+
+    <script src="launchpad.js"></script>
 
 </body>
 

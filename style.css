@@ -1,8 +1,9 @@
 body{
-    background-color: #eaf4ff;
-    text-align: center;
-    font-family: Georgia, sans-serif;
-    padding-top: 100px;
+    background-color:#eaf4ff;
+    text-align:center;
+    font-family:Georgia,sans-serif;
+    margin:0;
+    padding:0;
 }
 
 
@@ -168,4 +169,851 @@ footer{
     padding:20px;
     background-color:#0d47a1;
     color:white;
+}
+.launch-hero{
+
+    padding:80px 20px 50px;
+
+    text-align:center;
+
+}
+
+.launch-tag{
+
+    display:inline-block;
+
+    background:#dceeff;
+
+    color:#1565c0;
+
+    padding:10px 20px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.launch-hero h1{
+
+    font-size:58px;
+
+    color:#0d47a1;
+
+    margin-bottom:20px;
+
+}
+
+.launch-subtitle{
+
+    font-size:22px;
+
+    color:#555;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+.mission-briefing{
+
+    display:flex;
+    justify-content:center;
+
+    padding:20px;
+}
+
+.briefing-card{
+
+    background:white;
+
+    width:90%;
+
+    max-width:650px;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.briefing-card h2{
+
+    color:#1565c0;
+
+    margin-bottom:10px;
+
+    font-size:30px;
+
+}
+
+.briefing-card h3{
+
+    margin-top:25px;
+
+    color:#0d47a1;
+
+}
+.briefing-card input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:10px;
+
+    border-radius:10px;
+
+    border:2px solid #dbeafe;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+.briefing-card input:focus{
+
+    border-color:#1565c0;
+
+    box-shadow:0 0 10px rgba(21,101,192,.3);
+
+}
+.launch-btn{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:16px;
+
+    background:#1565c0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+.launch-btn:hover{
+
+    background:#0d47a1;
+
+    transform:translateY(-3px);
+
+}
+.brief-text{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+    line-height:1.6;
+
+}
+.briefing-card label{
+
+    display:block;
+
+    font-weight:600;
+
+    color:#0d47a1;
+
+    margin-top:20px;
+
+    margin-bottom:8px;
+
+}
+.status{
+
+    padding:15px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+}
+.ready{
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+}
+.focus-box{
+
+    background:#eef4ff;
+
+    color:#1565c0;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-top:8px;
+
+}
+.mission-briefing{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:70px 0;
+
+}
+.launch-btn:hover{
+
+    background:#0d47a1;
+
+    transform:translateY(-2px);
+
+}
+/* ====================================
+        MISSION BOARD
+==================================== */
+.mission-board{
+
+    width:90%;
+
+    max-width:850px;
+
+    margin:60px auto;
+
+}
+.board-text{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+.mission-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.mission-card{
+
+    background:white;
+
+    padding:22px 25px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+
+    cursor:pointer;
+
+}
+.mission-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+
+}
+.mission-card h3{
+
+    color:#0d47a1;
+
+    margin-bottom:12px;
+
+    font-size:22px;
+
+}
+.mission-card p{
+
+    color:#555;
+
+    font-size:17px;
+
+    margin-bottom:15px;
+
+}
+.mission-card span{
+
+    display:inline-block;
+
+    background:#e8f1ff;
+
+    color:#1565c0;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+.progress-section{
+
+    margin-top:40px;
+
+}
+.progress-bar{
+
+    width:100%;
+
+    height: 18px;
+
+    background: #dbeafe;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:20px;
+
+}
+.progress-fill{
+
+    width:45%;
+
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        #1565c0,
+        #42a5f5
+    );
+
+    transition:0.5s;
+
+}
+.progress-text{
+
+    margin-top:15px;
+
+    color:#555;
+
+    font-weight:bold;
+
+}
+
+/* ====================================
+        DAILY CHECK-IN
+==================================== */
+
+.daily-checkin{
+
+    width:90%;
+
+    max-width:850px;
+
+    margin:70px auto;
+
+}
+.checkin-text{
+
+    color:#666;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+}
+.check-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    margin-bottom:18px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+.check-item input{
+
+    width:22px;
+
+    height:22px;
+
+    cursor:pointer;
+
+}
+.check-item label{
+
+    font-size:18px;
+
+    color:#333;
+
+    cursor:pointer;
+
+}
+.checkin-btn{
+
+    margin-top:25px;
+
+    width:100%;
+
+    padding:16px;
+
+    background:#1565c0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+.checkin-btn:hover{
+
+    background:#0d47a1;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ===================================
+        MISSION CONTROL
+=================================== */
+
+.mission-control{
+
+    width:90%;
+
+    max-width:1100px;
+
+    margin:70px auto;
+
+}
+
+.control-text{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+.control-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+.control-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s;
+
+}
+
+.control-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.15);
+
+}
+
+.control-card h3{
+
+    color:#0d47a1;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.control-card p{
+
+    font-size:26px;
+
+    font-weight:bold;
+
+    color:#222;
+
+    margin-bottom:10px;
+
+}
+
+.control-card span{
+
+    color:#666;
+
+    font-size:15px;
+
+}
+.target-card{
+
+    border-top:6px solid #ef4444;
+
+}
+
+.streak-card{
+
+    border-top:6px solid #f59e0b;
+
+}
+
+.focus-card{
+
+    border-top:6px solid #2563eb;
+
+}
+
+.revision-card{
+
+    border-top:6px solid #22c55e;
+
+}
+
+
+/* ===================================
+        MISSION TIMELINE
+=================================== */
+
+.mission-timeline{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:70px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,0.08);
+
+    text-align:left;
+
+}
+
+.mission-timeline h2{
+
+    margin-top:0;
+
+    margin-bottom:10px;
+
+    text-align:center;
+
+}
+
+.timeline-text{
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:17px;
+
+    margin-bottom:40px;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    margin-left:30px;
+
+}
+
+/* Vertical connecting line */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:10px;
+
+    top:10px;
+
+    bottom:10px;
+
+    width:3px;
+
+    background:#dbeafe;
+
+}
+
+/* Each timeline step */
+
+.timeline-step{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+/* Timeline dot */
+
+.timeline-step .dot{
+
+    width:20px;
+
+    height:20px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:4px solid #cbd5e1;
+
+    position:relative;
+
+    z-index:2;
+
+    flex-shrink:0;
+
+}
+
+/* Completed mission */
+
+.timeline-step.completed .dot{
+
+    background:#22c55e;
+
+    border-color:#22c55e;
+
+}
+
+/* Current mission */
+
+.timeline-step.current .dot{
+
+    background:#2563eb;
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 7px #dbeafe;
+
+}
+
+/* Timeline text */
+
+.timeline-step h3{
+
+    margin:0 0 6px;
+
+    color:#0d47a1;
+
+    font-size:20px;
+
+}
+
+.timeline-step p{
+
+    margin:0;
+
+    color:#666;
+
+    font-size:16px;
+
+}
+
+/* ===================================
+        MISSION COMPLETE
+=================================== */
+
+/* ===================================
+        MISSION COMPLETE
+=================================== */
+
+.mission-complete-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    background:linear-gradient(
+        135deg,
+        #e8f5e9,
+        #f1f8e9
+    );
+
+    border:2px solid #a5d6a7;
+
+    border-radius:18px;
+
+    text-align:center;
+
+}
+
+.mission-complete-message h3{
+
+    margin:0 0 8px;
+
+    color:#2e7d32;
+
+    font-size:24px;
+
+}
+
+.mission-complete-message p{
+
+    margin:0;
+
+    color:#4b5563;
+
+    font-size:16px;
+
+}
+/* ===================================
+        MISSION COMPLETE
+=================================== */
+
+.mission-complete-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    background:linear-gradient(
+        135deg,
+        #e8f5e9,
+        #f1f8e9
+    );
+
+    border:2px solid #a5d6a7;
+
+    border-radius:18px;
+
+    text-align:center;
+
+}
+
+.mission-complete-message h3{
+
+    margin:0 0 8px;
+
+    color:#2e7d32;
+
+    font-size:24px;
+
+}
+
+.mission-complete-message p{
+
+    margin:0;
+
+    color:#4b5563;
+
+    font-size:16px;
+
+}
+
+/* ===================================
+        ACTIVE MISSION
+=================================== */
+
+.active{
+
+    background:#e3f2fd;
+
+    color:#1565c0;
+
+}
+/* ===================================
+        EDITABLE MISSIONS
+=================================== */
+
+.mission-input{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+    padding:10px;
+
+    margin:8px 0 12px;
+
+    border:1px solid #dbeafe;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    color:#333;
+
+    background:#f8fbff;
+
+    outline:none;
+
+}
+
+.mission-input:focus{
+
+    border-color:#1565c0;
+
+    background:white;
+
+    box-shadow:0 0 8px rgba(21,101,192,.15);
+
 }
